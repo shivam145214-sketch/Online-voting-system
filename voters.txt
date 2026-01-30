@@ -1,0 +1,6 @@
+12345,sunil kumar,1
+12345,Mukul yadav,0
+123abc,Shivay,1
+123qw,asdf,0
+24546,vimla,0
+2464,hgjf,0
